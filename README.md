@@ -11,8 +11,8 @@ No server uploads, no backend storage.
 ---
 
 ## App Preview
-<image src="assets/videoCompressor1.png">App Preview</image>
-<image src="assets/videoCompressor2.png">App Preview</image>
+<image src="assets/videoCopressor1.png">App Preview</image>
+<image src="assets/videoCopressor2.png">App Preview</image>
 
 ## Demo / Features
 <video src="assets/compressed_videoCompressor.mp4">App Demo</video>
